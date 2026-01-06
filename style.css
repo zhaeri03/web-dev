@@ -1,0 +1,480 @@
+/* General styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*animation text */
+
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f7;
+    background-image: url('/Image/loginBackground.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #333;
+}
+
+.navbar-logo {
+    height: 100%; 
+    max-height: 40px; 
+    width: auto; 
+}
+
+
+.login-container {
+    width: 100%;
+    max-width: 700px;
+    background-color: rgba(255, 255, 255, 0.8); /* White with 80% opacity */
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+
+.login-container h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #666;
+    text-align: left;
+}
+
+.input-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 10px;
+    background-color: #f9f9f9;
+}
+
+.input-group i {
+    color: #888;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.input-group input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+}
+
+.input-group .toggle-password {
+    cursor: pointer;
+    color: #888;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+.login-button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #226ee0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.login-button:hover {
+    background-color: #f8e90f;
+    color: #000000;
+}
+
+.links {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.links a {
+    color: #007bff;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.links a:hover {
+    text-decoration: underline;
+}
+
+.links span {
+    color: #666;
+    margin: 0 5px;
+}
+
+
+.registration-container {
+    margin: auto;
+    width: 100%;
+    max-width: 800px;
+    background-color: rgba(255, 255, 255, 0.8); /* White with 80% opacity */
+    padding: 20px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.registration-container h2 {
+    font-size: 20px;
+    margin-bottom: 20px;
+    color: #666;
+    text-align: left;
+}
+
+.register-button {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    color: #fff;
+    background-color: #226ee0;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.register-button:hover {
+    background-color: #eaee05;
+    color: #000000;
+}
+
+/* Error message styling */
+.error-message {
+    color: red;
+    font-size: 14px;
+    margin-top: 15px;
+    text-align: center;
+}
+
+.error-message p {
+    margin: 5px 0;
+}
+
+.go-back {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.go-back a {
+    color: #007bff;
+    text-decoration: none;
+    
+    
+}
+
+.go-back a:hover {
+    text-decoration: underline;
+}
+
+/* Center the GIF */
+.gif-container {
+    position: absolute;
+    top: 160px;
+    left: 520px;
+}
+
+.gif-container img {
+    max-width: 100%;  /* Ensure the GIF is responsive */
+    height: auto;     /* Maintain aspect ratio */
+    display: block;   /* Remove any spacing around the image */
+}
+/*------------NAVIGATION BAR------------*/
+.topnav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: white;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    z-index: 1000;
+}
+
+.topnav .icon {
+    display: block;
+    cursor: pointer;
+    color: #333;
+    font-size: 24px;
+}
+
+.dropdown {
+    padding-top: 10px;
+    display: none;
+    position: absolute;    
+    top: 50px;
+    left: 0px;
+    width: 20%;
+    background-color: white;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 4px;
+    overflow: hidden;
+    z-index: 999;
+}
+.dropdown h3{
+padding: 10px 10px;
+font-size: 16px;
+}
+
+.dropdown a {
+    color: #333;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 16px;
+}
+
+.dropdown a:hover {
+    background-color: red;
+    color: white;
+    display: block;
+}
+.topnav .icon.active + .dropdown {
+    display: block;
+}
+.logo img{
+    max-height: 40px;
+    }
+/*-----------------user profile--------------------*/
+.inner-container{
+display:block;
+position: relative;
+margin: 0px;
+padding-top: 60px;
+width: 500px;
+height: 100%;
+background-color: rgba(255, 255, 255, 0.8); /* White with 80% opacity */
+font-family: Arial, sans-serif;
+border-radius: 2%;
+box-sizing: border-box;
+box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+
+}
+.inner-container h2{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    color: #666;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 10px;
+}
+.inner-container h3{
+    margin: 0px 0px;
+    padding-left: 10px;
+    padding-bottom: 0px;
+}
+.inner-container p{
+    color: #666;
+    font-family: Arial, sans-serif;
+    padding: 20px 10px;
+    text-align: center;
+    font-size: 16pt;
+}
+.display{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    margin: 10px 10px;
+}
+.logout-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    text-align: center;
+    align-items: center;
+    height: 30%;
+}
+.logout-btn{
+    align-items: center;
+    display: inline-block;
+    padding: 15px 30px;
+    font-size: 16px;
+    width: 30%;
+    text-decoration: none;
+    color: #fff;
+    background-color: #007bff; /* White with 80% opacity */
+    border-radius: 4%;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.logout-btn:hover{
+    background-color: red; /* Darker blue on hover */
+    color: white;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+.edit-icon{
+    width: 16px;
+    height: 16px;
+    vertical-align: middle;
+    margin-right: 10px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+.edit-icon:hover{
+    content: url(/Image/pencil_hover.png); /*change the icon when hover*/
+}
+/*---------------EDIT FORM---------------*/
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Center the modal */
+    z-index: 1000; /* Ensure it appears above other elements */
+    background-color: #fff; 
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 400px;
+    max-width: 90%;
+    font-family: Arial, sans-serif;
+}
+
+.modal-overlay {
+    display: none; /* Hidden by default */
+    position: fixed; /* Cover the entire screen */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); 
+    z-index: 999; 
+}
+
+.modal-content .close {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #333;
+    transition: color 0.2s;
+}
+.modal-content .close:hover {
+    color: red;
+}
+#modal-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+    color: #444;
+}
+#field-label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: #555; /* Medium grey */
+}
+#edit-field {
+    width: 100%; /* Full width */
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc; /* Light grey border */
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box; /* Include padding in width */
+    outline: none; /* Remove blue outline on focus */
+    transition: border 0.3s;
+}
+#edit-field:focus {
+    border: 1px solid #007bff; /* Highlight border on focus */
+}
+#save-btn {
+    width: 100%; /* Full width */
+    padding: 10px;
+    background-color: #007bff; /* Blue background */
+    color: white; /* White text */
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+#save-btn:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+/*--------------BOOKING HISTORY----------*/
+table{
+    padding-top: 2px;
+    width: 90%;
+}
+th{
+    padding: 0px;
+}
+th img{
+    width: 10px;
+    height: 10px;
+}
+tr{
+    font-size: 10pt;
+    color:#333;
+}
+.view-details {
+    margin-right: 10px;
+    width: 100%; /* Full width */
+    background-color: #007bff; /* Blue background */
+    color: white; /* White text */
+    border: none;
+    padding: 2px;
+    border-radius: 5px;
+    font-size: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+.view-details:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+#text{
+    margin: 10px;
+}
+.checkin-container {
+    display:block;
+    padding-top: 10px;
+    justify-content: center; 
+    align-items: center; 
+    text-align: center; 
+}
+.checkin-btn{
+    justify-content: center;
+    align-items: center;
+    display: inline-block;
+    padding: 15px 30px;
+    font-size: 16px;
+    width: 30%;
+    text-decoration: none;
+    color: #fff;
+    background-color: #007bff; /* White with 80% opacity */
+    border: none;
+    border-radius: 4%;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.checkin-btn:hover{
+    background-color: #0056b3; /* Darker blue on hover */
+    color: white;
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+
+
+
